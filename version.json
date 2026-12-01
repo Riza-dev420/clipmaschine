@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.01.6",
-  "sha256": "7d2085c745533c3f9835e4b3f5a7f5592a76d808ab4b7a83526758f01e8e79ae",
-  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.6/ClipMaschine-Setup-2026.12.01.6.exe",
-  "text": "X schließt das Programm ganz, Glocke schaltet Benachrichtigungen aus",
-  "sig": "61956c12db23a76559c4e51308c343c3b02edd415364f9885096cf47e4689bc32767535c3d7056c7418c58f2ccf3312fb8cffc71a64633e4c0616fb921b54306"
+  "version": "2026.12.01.7",
+  "sha256": "c38de27a2cd3c1b03536e65d916f8577c0ebe72b7aa23d5eca701265ec6fbb6d",
+  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.7/ClipMaschine-Setup-2026.12.01.7.exe",
+  "text": "Öffnet als eigenes Programmfenster (Edge, Chrome oder Brave)",
+  "sig": "dc4897079cab735e58902d8660ea947a071652a0f770f5dff0ad99a1e853bf2222b17834828a6cff92bef7ad1fa395c3919ee4bb958507af79bd74c222b7060e"
 }
