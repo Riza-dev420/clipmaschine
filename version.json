@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.01.3",
-  "sha256": "5475d3962bd47655ce83236c2b3659c824bebb116b906eb0b07b31139f823b59",
-  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.3/ClipMaschine-Setup-2026.12.01.3.exe",
-  "text": "Erste Version",
-  "sig": "d4228409c3571ce06ad28641ff67372eb6da3b0538b43957c13a4aac874b002ae2b9f08ac759b2e03fc0ad270dd8f7a9533df69471f33962e128e4006d3bae0b"
+  "version": "2026.12.01.4",
+  "sha256": "44bca9dfc9d56e73ecf15895f3f2c8991e7aa68f81e17d19f2d3b6580fc12438",
+  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.4/ClipMaschine-Setup-2026.12.01.4.exe",
+  "text": "Lautstärke-Regler beim Anschauen + Original-Ton und Hintergrundmusik im Editor",
+  "sig": "b873511e5e2a84ca121f10c3d6bfc9bfc79a33781ecfaae8cff0786724c96854c986eee5a447c2b2a3a63eee385649fbfea2109dc05cba185c1c58512d1c6207"
 }
