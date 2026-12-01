@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.01.5",
-  "sha256": "23f732a54ad980572fc4b062e6114e57326d1e4f7066c8dce0db65b6bcf22616",
-  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.5/ClipMaschine-Setup-2026.12.01.5.exe",
-  "text": "Einfacher TikTok-Login: Mit TikTok anmelden, Konten mit Bild + Abmelden",
-  "sig": "74f9d1994fd34a04f189545edb7b8b817a784b5ed579de9ce0523f5a01ba51469e35efcefa9fd750570c2cd692fad448741bc6392dc3a60f7286588bde0f3b0b"
+  "version": "2026.12.01.6",
+  "sha256": "7d2085c745533c3f9835e4b3f5a7f5592a76d808ab4b7a83526758f01e8e79ae",
+  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.6/ClipMaschine-Setup-2026.12.01.6.exe",
+  "text": "X schließt das Programm ganz, Glocke schaltet Benachrichtigungen aus",
+  "sig": "61956c12db23a76559c4e51308c343c3b02edd415364f9885096cf47e4689bc32767535c3d7056c7418c58f2ccf3312fb8cffc71a64633e4c0616fb921b54306"
 }
