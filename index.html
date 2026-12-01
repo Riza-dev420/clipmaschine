@@ -82,7 +82,7 @@
     <div>
       <h1>Twitch-Highlights rein.<br><em>Fertige TikToks</em> raus.</h1>
       <p>Die Clip-Maschine findet die besten Momente deiner Streamer, schneidet sie auf Hochformat, setzt Untertitel und plant deine Posts – du gibst nur noch den Daumen hoch.</p>
-      <a class="knopf" href="download/Clip-Maschine.zip" download>3 Tage kostenlos testen</a>
+      <a class="knopf" href="#" download>3 Tage kostenlos testen</a>
       <a class="knopf leer js-kauf" href="#preis" style="margin-left:8px">Kaufen – 19,99 €/Monat</a>
       <div class="unter">Für Windows 10/11 · Testen ohne Anmeldung, ohne Zahlungsdaten · monatlich kündbar</div>
     </div>
@@ -98,12 +98,12 @@
 <section id="testen"><div class="w">
   <h2>Kostenlos testen in 3 Minuten</h2>
   <div class="schritte">
-    <div class="schritt"><b>1</b><h3>Herunterladen</h3><p><a href="download/Clip-Maschine.zip" download>Clip-Maschine.zip</a> laden und in einen festen Ordner entpacken.</p></div>
-    <div class="schritt"><b>2</b><h3>Einrichten</h3><p><code>EINRICHTEN.bat</code> doppelklicken – Python, ffmpeg und alles Nötige kommen von allein.</p></div>
-    <div class="schritt"><b>3</b><h3>Starten</h3><p>„Clip-Maschine“ auf dem Desktop öffnen. Die ersten 3 Tage ist alles frei.</p></div>
+    <div class="schritt"><b>1</b><h3>Herunterladen</h3><p><a href="#" download>ClipMaschine-Setup.exe</a> herunterladen.</p></div>
+    <div class="schritt"><b>2</b><h3>Installieren</h3><p>Doppelklicken, „Installieren“ – fertig. Kein Python, keine Befehle, alles ist dabei.</p></div>
+    <div class="schritt"><b>3</b><h3>Starten</h3><p>„Clip-Maschine“ auf dem Desktop öffnen. Die ersten 3 Tage ist alles frei, Updates kommen automatisch.</p></div>
     <div class="schritt"><b>4</b><h3>Gefällt's?</h3><p>Lizenz kaufen, Schlüssel aus der Mail unter „Lizenz“ eintragen – fertig.</p></div>
   </div>
-  <p class="leise" style="font-size:14px;margin-top:16px">Windows zeigt beim ersten Start evtl. „Der Computer wurde durch Windows geschützt“ – auf „Weitere Informationen → Trotzdem ausführen“ klicken.</p>
+  <p class="leise" style="font-size:14px;margin-top:16px">Windows zeigt beim Installieren evtl. „Der Computer wurde durch Windows geschützt“ – auf „Weitere Informationen → Trotzdem ausführen“ klicken.</p>
 </div></section>
 
 <section id="so-gehts"><div class="w">
@@ -144,13 +144,13 @@
       <li>Einrichtung per Doppelklick</li>
     </ul>
     <a class="knopf js-kauf" href="#" style="width:100%;text-align:center">Jetzt kaufen</a>
-    <a href="download/Clip-Maschine.zip" download style="display:block;text-align:center;margin-top:12px">oder erst 3 Tage kostenlos testen</a>
+    <a href="#" download style="display:block;text-align:center;margin-top:12px">oder erst 3 Tage kostenlos testen</a>
   </div>
 </div></section>
 
 <section id="fragen"><div class="w">
   <h2>Häufige Fragen</h2>
-  <details><summary>Was brauche ich?</summary><p>Einen Windows-10/11-PC mit Internet. Python und ffmpeg installiert die Einrichtung automatisch. Eine Grafikkarte ist nicht nötig.</p></details>
+  <details><summary>Was brauche ich?</summary><p>Einen Windows-10/11-PC mit Internet. Alles Nötige ist im Installer dabei. Eine Grafikkarte ist nicht nötig.</p></details>
   <details><summary>Wie funktioniert die Lizenz?</summary><p>Du trägst den Schlüssel aus deiner Kauf-Mail im Programm ein. Er gilt 30 Tage. Mit jeder Monatszahlung bekommst du einen neuen, den du unter „Lizenz“ einträgst – er verlängert ab dem alten Ablauf, du verlierst keinen Tag.</p></details>
   <details><summary>Darf ich Clips von jedem Streamer posten?</summary><p>Nur von Streamern, die das Clippen und Wiederveröffentlichen ihrer Inhalte erlauben. Frag im Zweifel nach – der Streamer-Finder schreibt dir die Anfrage vor. Für die Inhalte, die du postest, bist du selbst verantwortlich.</p></details>
   <details><summary>Postet die Maschine selbst auf TikTok?</summary><p>Fertige Clips landen in einem Upload-Ordner und TikTok Studio öffnet sich – reinziehen, Zeit wählen, fertig. Du hast damit immer die volle Kontrolle über deinen Kanal.</p></details>
@@ -167,6 +167,10 @@
   const KAUF_LINK = "";
   // ⇩ Auf true stellen, sobald der Test-Download öffentlich sein soll (ZIP liegt dann in download/)
   const DOWNLOAD_AN = false;
+  // Download = immer das zuletzt freigegebene Setup (version.json schreibt UPDATE-FREIGEBEN.bat)
+  if (DOWNLOAD_AN) fetch("version.json?t=" + Date.now()).then(r => r.json()).then(v => {
+    document.querySelectorAll("a[download]").forEach(a => { a.href = v.url; a.title = "Version " + v.version; });
+  }).catch(() => {});
   if (!DOWNLOAD_AN) document.querySelectorAll("a[download]").forEach(a => {
     a.removeAttribute("download"); a.href = "#";
     a.addEventListener("click", e => { e.preventDefault(); alert("Der Test-Download startet in Kürze!"); });
