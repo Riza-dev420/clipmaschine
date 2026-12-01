@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.01.4",
-  "sha256": "44bca9dfc9d56e73ecf15895f3f2c8991e7aa68f81e17d19f2d3b6580fc12438",
-  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.4/ClipMaschine-Setup-2026.12.01.4.exe",
-  "text": "Lautstärke-Regler beim Anschauen + Original-Ton und Hintergrundmusik im Editor",
-  "sig": "b873511e5e2a84ca121f10c3d6bfc9bfc79a33781ecfaae8cff0786724c96854c986eee5a447c2b2a3a63eee385649fbfea2109dc05cba185c1c58512d1c6207"
+  "version": "2026.12.01.5",
+  "sha256": "23f732a54ad980572fc4b062e6114e57326d1e4f7066c8dce0db65b6bcf22616",
+  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.5/ClipMaschine-Setup-2026.12.01.5.exe",
+  "text": "Einfacher TikTok-Login: Mit TikTok anmelden, Konten mit Bild + Abmelden",
+  "sig": "74f9d1994fd34a04f189545edb7b8b817a784b5ed579de9ce0523f5a01ba51469e35efcefa9fd750570c2cd692fad448741bc6392dc3a60f7286588bde0f3b0b"
 }
