@@ -1,7 +1,7 @@
 {
-  "version": "2026.12.01.7",
-  "sha256": "c38de27a2cd3c1b03536e65d916f8577c0ebe72b7aa23d5eca701265ec6fbb6d",
-  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.7/ClipMaschine-Setup-2026.12.01.7.exe",
-  "text": "Öffnet als eigenes Programmfenster (Edge, Chrome oder Brave)",
-  "sig": "dc4897079cab735e58902d8660ea947a071652a0f770f5dff0ad99a1e853bf2222b17834828a6cff92bef7ad1fa395c3919ee4bb958507af79bd74c222b7060e"
+  "version": "2026.12.01.8",
+  "sha256": "7717b05383ff7019107ff2448c31ad8b1c832f50d6048c04b200887cffe47c7c",
+  "url": "https://github.com/Riza-dev420/clipmaschine/releases/download/v2026.12.01.8/ClipMaschine-Setup-2026.12.01.8.exe",
+  "text": "Streamer-Liste auf einmal einfügen (mit Komma getrennt)",
+  "sig": "e749d2c340a600bbdd8b7f503fb0a337859ae2d1bdc056c896d4629b1f66d021324d9e33326e7ff10624de44933b37a435c227ea00559d8291237c6e02b1e702"
 }
